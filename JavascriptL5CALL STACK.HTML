@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Intro to call stack</title>
+
+    </head>
+    <body>
+        <script>
+            function first(){
+                console.log("hey I'm the first function!")
+                second()
+            }
+            function second(){
+                console.log("hey I'm the second function!")
+            }
+            function third(){ 
+                console.log("hey I'm the third function!")
+                first()
+            }
+            third()
+        </script>
+    </body>
+    </html>
